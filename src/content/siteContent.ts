@@ -149,7 +149,7 @@ export const seoEntries: Readonly<Record<string, SeoEntry>> = {
   "/privacy": {
     title: "My Stream Timer Privacy Policy",
     description:
-      "Read the My Stream Timer privacy policy covering data collection, third-party sharing, and how Refractored LLC handles website and app privacy.",
+      "Read the My Stream Timer privacy policy covering data collection, Sentry crash reporting, third-party sharing, and how Refractored LLC handles website and app privacy.",
     path: "/privacy"
   },
   "/404": {
@@ -172,7 +172,7 @@ export const storeLinks = {
   youtubeVideoId: "j_GdGIdDRxI",
   deckboard: "https://daraoladapo.github.io/stream-deckboard/",
   tinyToolTown: "https://www.tinytooltown.com/",
-  supportEmail: "mailto:refractoredllc@gmail.com?subject=My%20Stream%20Timer%20Support"
+  supportEmail: "mailto:contact@refractored.com?subject=My%20Stream%20Timer%20Support"
 } as const;
 
 export function isPluginAvailable() {
