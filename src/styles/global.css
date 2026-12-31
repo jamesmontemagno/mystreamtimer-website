@@ -1565,6 +1565,16 @@ img {
   color: var(--muted);
 }
 
+.prose ul {
+  color: var(--muted);
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+
+.prose li + li {
+  margin-top: 0.35rem;
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
